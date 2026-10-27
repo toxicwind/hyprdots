@@ -1,0 +1,29 @@
+/diagnose.result
+/cache
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+/dots/.config/quickshell/ii/.qmlls.ini
+
+# exp-update
+/.update-lock
+
+# custom os-release
+/os-release
+
+# Emacs auto backup file
+*~
+
+
+# Ignore all dotfiles on root
+/.*
+!/.git*
+
+# token-scrub 2026-09-14: never commit secrets
+*.pat
+github_*_pat.json
+.env*
+*secret*
+*token*
